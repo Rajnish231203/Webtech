@@ -1,0 +1,90 @@
+#container{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgb(127, 255, 172);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+#circle{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: rgb(127, 234, 255);
+}
+
+#innercontainer{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgb(234, 127, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#doubleinnercontainer{
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgb(255, 197, 127);
+}
+
+#image{
+    width: 130px;
+    height: 170px;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: rgba(197, 249, 192, 0.433);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+img{
+    width: 100px;
+    height: 150px;
+    border-radius: 5%;
+}
+.img3{
+    width: 200px;
+    height: 280px;
+    border-radius: 5%;
+
+}
+
+#outsideBox{
+    height: 95vh;
+    width: 95vw;
+    border: 2px solid black;
+    border-radius: 5%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 5px;
+
+
+}
+
+.image3{
+    width: 30%;
+    height: 70vh;
+    border: 2px solid black;
+    border-radius: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}

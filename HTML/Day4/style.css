@@ -1,0 +1,146 @@
+.header{
+    width: 100%;
+    height: 55px;
+    background-color: rgba(193, 193, 255, 0.703);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65%;
+}
+
+.left{
+    width: 10%;
+    height: 55px;
+    /* border: 2px solid burlywood; */
+    background-color: rgb(250, 223, 195);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    width: 45px;
+    height: 45Px;
+    border-radius: 50%;
+
+}
+
+.right{
+    width: 25%;
+    height: 55px;
+    background-color: rgb(175, 215, 250);
+    /* border: 2px solid burlywood; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.login{
+    width: 30%;
+    height: 25px;
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.Cart{
+    width: 30%;
+    height: 25px;
+    background-color: aliceblue;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation{
+    width: 100%;
+    height: 45px;
+    background-color: rgba(148, 148, 255, 0.249);
+    color: rgb(95, 94, 94);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.bannerImage{
+    width: 100%;
+    height: 250px;
+
+}
+
+.mainContent{
+    width: 100%;
+    height: 70000px;
+    background-color: rgb(242, 228, 210);
+    color: aliceblue;
+  
+}
+
+.moulding{
+    width: 90%;
+    height: 170px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: rgba(218, 218, 204, 0.614);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+.mitems{
+    width: 25%;
+    height: 150px;
+    background-color: rgb(84, 18, 189);
+}
+
+.farma{
+    width: 90%;
+    height: 170px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: rgba(218, 218, 204, 0.614);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+
+.fitems{
+    width: 25%;
+    height: 150px;
+    background-color: rgb(84, 18, 189);
+}
+
+.turing{
+    width: 90%;
+    height: 170px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: rgba(218, 218, 204, 0.614);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+.titems{
+    width: 25%;
+    height: 150px;
+    background-color: rgb(84, 18, 189);
+}
+
+.footer{
+    width: 100%;
+    height: 250px;
+    background-color: rgba(45, 45, 45, 0.658);
+}
